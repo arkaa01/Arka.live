@@ -1,0 +1,21 @@
+export const personalData = {
+  name: "ARKA GHOSH",
+  profile: '/profile.png',
+  profile1: '/profile1.png',
+  designation: "Software Engineer",
+  description1: "I am Arka, a Software Developer passionate about Research and Development, currently exploring to fulfill the entire desire.",
+  description2: "I believe every project is a chance to learn and improve.I aim to build meaningful digital experiences that help people and business thrive in the digital world. With curiosity as my guide,I'm always ready for new challenges.",
+  description3: "Bring into reality the possibility of the improbable. Say to yourself, as Henry Ford said to his engineers, 'Keep Working.'",
+  email: 'arkaghosh592@gmail.com',
+  phone: '+919382628050',
+  address: 'Kolkata,West Bengal',
+  github: 'https://github.com/arkaa01',
+  facebook: 'https://www.facebook.com/arka.ghosh.18007/',
+  linkedIn: 'https://www.linkedin.com/in/arka-ghosh01/',
+  twitter: 'https://x.com/arkaa_ghosh',
+  stackOverflow: 'https://stackoverflow.com/users/26605986/arka-ghosh',
+  leetcode: "https://leetcode.com/u/Arka_ghosh21/",
+  instagram: "https://www.instagram.com/arkaa_ghosh/",
+  devUsername: "arkaghosh",
+  resume: "https://drive.google.com/file/d/1R2VpD3yXTLw0STXT1uIz03dPnqAvtk5B/view?usp=drive_link"
+}
